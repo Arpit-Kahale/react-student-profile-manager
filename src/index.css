@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, #7c3aed, transparent 40%),  /* purple */
+    radial-gradient(circle at bottom right, #ec4899, transparent 40%), /* pink */
+    linear-gradient(135deg, #0f172a, #0f172a); /* dark base */
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,0.15);
+  box-shadow:
+    0 25px 60px rgba(0,0,0,0.6),
+    inset 0 0 30px rgba(255,255,255,0.05);
+}
+
+h2, h3 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #c084fc, #f472b6); /* purple-pink gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.08);
+  color: #f9fafb;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+form input::placeholder {
+  color: #d1d5db;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #c084fc; /* purple focus */
+  box-shadow: 0 0 0 4px rgba(192,132,252,0.25);
+}
+
+form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, #c084fc, #ec4899); /* purple-pink */
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: 0.35s;
+}
+
+form button:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow:
+    0 15px 40px rgba(192,132,252,0.5),
+    0 0 30px rgba(236,72,153,0.4);
+}
+
+.student-card {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.12),
+    rgba(255,255,255,0.03)
+  );
+  border: 1px solid rgba(255,255,255,0.18);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+}
+
+.student-card h4 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: #f8fafc;
+}
+
+.student-card p {
+  margin: 0;
+  font-size: 13px;
+  color: #d8b4fe; /* light purple text */
+}
+
+.student-card button {
+  margin-top: 12px;
+  padding: 7px 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #f472b6, #db2777); /* pink-magenta */
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.student-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(244,114,182,0.6);
+}
